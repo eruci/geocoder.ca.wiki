@@ -19,3 +19,7 @@
 
 ## Minor changes
 * proper case formatting of city names and address names.
+
+## Known Issues
+
+* none
