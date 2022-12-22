@@ -6,6 +6,8 @@
 * You can geocode points on interest as well as street addresses.
 * You may use both 'geonumber` as well as `latitude`,`longitude` arguments for reverse geocoding.
 
+# geocoder.ca API (production version)
+
 ## Internals
 * Geocoder.ca now uses a customized implementation of the Hilbert Curve for geo indexing resulting in a 50% gain in performance.
 * The latest version of street address data from statistics Canada road network file has been cleaned up and imported into the search index.
