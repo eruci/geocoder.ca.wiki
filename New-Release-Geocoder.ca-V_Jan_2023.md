@@ -2,7 +2,7 @@
 * Gist: Geocoder.ca API is now a mature codebase, most changes are internal enhancements resulting in more data coverage, faster performance and stability. 
 
 # geocoder.ca API (development version)
-* The autocomplete API will also return "PO Box" matches on certain inputs.
+
 * You can geocode points on interest as well as street addresses.
 
 
@@ -21,6 +21,7 @@
 ## New Features
 * Optionally you may request the nearest points of interest to be returned with your reverse geocoding search. More on the Places Search API
 * You may use both `geonumber` as well as `latitude`,`longitude` arguments for reverse geocoding. 
+* The autocomplete API will also return "PO Box" matches on certain inputs.
 
 ## Breaking changes
 * none
