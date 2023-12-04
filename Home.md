@@ -6,6 +6,9 @@
 * Unlimited credits: $1000USD per month (unlimited access to all API endpoints. Rate limit: up to 10 per sec.)
 * Canadian Postal Code Dataset: $808CAD one time fee + $100CAD per month for updates and more data format options (optional - the dataset is updated on the 1st day of each month). 
 
+# How do these changes impact existing customers?
+
+* Unless otherwise agreed, the new pricing will take effect for existing subscription customers from 1 June 2023. We will be in touch by email with all current geocoding subscription customers who are impacted by these changes.
 
 
 # geocoder.ca API 
