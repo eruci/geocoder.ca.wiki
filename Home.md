@@ -10,7 +10,6 @@
 
 * Unless otherwise agreed, the new pricing will take effect for existing subscription customers from 1 June 2023. We will be in touch by email with all current geocoding subscription customers who are impacted by these changes.
 
-
 # geocoder.ca API 
 * The autocomplete API will also return "PO Box" matches depending on the input.
 * You can geocode points on interest as well as street addresses.
